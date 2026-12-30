@@ -9,9 +9,9 @@
 
 - [Professor Messer: Network+ N10-009 videos](https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/) (free)
 - [Professor Messer: Security+ SY0-801 videos](https://www.professormesser.com/sy0-801-certification-course/) (free)
-- [Jason Dion / Dion Training: Security+ SY0-801](https://www.diontraining.com/pages/comptia-security-sy0-801) (paid). Also get the N10-009 course and practice exams.
-- CompTIA exam objectives (free PDFs): your master checklist. Mark each line red, yellow or green.
-- Hands-on tools (free or free tier): Cisco Packet Tracer, Wireshark, VirtualBox, a Linux virtual machine and TryHackMe.
+- [Jason Dion / Dion Training: Security+ SY0-801](https://www.diontraining.com/pages/comptia-security-sy0-801) (paid). Also get the [N10-009 course](https://www.diontraining.com/products/comptia-network-n10-009-full-course) and [practice exams](https://www.diontraining.com/products/comptia-network-n10-009-practice-exam).
+- CompTIA exam objectives (free PDFs): [Network+ N10-009](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) and [Security+ SY0-801](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928), your master checklist. Mark each line red, yellow or green.
+- Hands-on tools (free or free tier): [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer), [Wireshark](https://www.wireshark.org/download.html), [VirtualBox](https://www.virtualbox.org/wiki/Downloads), a Linux virtual machine (such as [Ubuntu Desktop](https://ubuntu.com/download/desktop)) and [TryHackMe](https://tryhackme.com/).
 - Anki or another flashcard app for ports, protocols and acronyms.
 
 ## Weekly routine
