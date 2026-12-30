@@ -51,6 +51,8 @@ Exam weighting: Troubleshooting 24%, Networking Concepts 23%, Implementation 20%
 
 ## Phase 2: Security+ (weeks 11–20)
 
+Exam weighting: Security Operations 27%, Threats/Vulnerabilities/Attacks 24%, Security Architecture 19%, General Security Concepts 16%, Security Program Management and Oversight 14%.
+
 - [ ] **Week 11:** Security concepts, control types, zero trust, change management
   - Lab: classify the controls protecting your own accounts
 - [ ] **Week 12:** Encryption, hashing, signatures, certificates and PKI
