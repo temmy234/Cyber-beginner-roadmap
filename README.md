@@ -2,17 +2,19 @@
 
 For a complete beginner · Prepared December 2026
 
+This page is the overview. The week-by-week plan is in the **[full 28-week roadmap](cybersecurity-roadmap.md)**.
+
 ## Contents
 
 - [At a glance](#at-a-glance)
-- [Before you start](#before-you-start)
-- [Resources](#resources)
-- [Weekly routine](#weekly-routine)
-- [Phase 1: Network+](#phase-1-network-weeks-110)
-- [Phase 2: Security+](#phase-2-security-weeks-1120)
-- [Phase 3: AI governance](#phase-3-ai-governance-weeks-2128)
-- [Readiness checkpoints](#readiness-checkpoints)
-- [After the roadmap](#after-the-roadmap)
+- [Before you start](cybersecurity-roadmap.md#before-you-start)
+- [Resources](cybersecurity-roadmap.md#resources)
+- [Weekly routine](cybersecurity-roadmap.md#weekly-routine)
+- [Phase 1: Network+](cybersecurity-roadmap.md#phase-1-network-weeks-110)
+- [Phase 2: Security+](cybersecurity-roadmap.md#phase-2-security-weeks-1120)
+- [Phase 3: AI governance](cybersecurity-roadmap.md#phase-3-ai-governance-weeks-2128)
+- [Readiness checkpoints](cybersecurity-roadmap.md#readiness-checkpoints)
+- [After the roadmap](cybersecurity-roadmap.md#after-the-roadmap)
 
 ## At a glance
 
