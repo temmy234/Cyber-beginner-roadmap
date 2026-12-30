@@ -99,7 +99,7 @@ Core references: [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai
 - [ ] **Week 28:** Capstone and review
   - **Milestone: publish a governance pack with your inventory, policy, risk register and impact assessment**
 
-**EU AI Act dates to know:** transparency duties have applied since 2 August 2026. High-risk duties now apply from 2 December 2027 (Annex III uses, such as hiring and education) and 2 August 2028 (AI in regulated products).
+**EU AI Act dates to know:** transparency duties have applied since 2 August 2026. One of them is [watermarking](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act): providers of generative AI must mark its output so that software can detect it as AI-made. Generative AI systems already on the market before 2 August 2026 had until 2 December 2026 to comply with this duty. High-risk duties now apply from 2 December 2027 (Annex III uses, such as hiring and education) and 2 August 2028 (AI in regulated products).
 
 On the same January 4, 2027 start, this phase runs from May 24 to July 18, 2027.
 
